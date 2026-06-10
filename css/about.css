@@ -1,0 +1,418 @@
+/* ── About page overrides ─────────────────────── */
+body {
+  background-color: #f5f2ed;
+  background-image:
+    linear-gradient(rgba(60,50,40,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(60,50,40,0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  color: #1c1917;
+}
+
+/* ── Main ─────────────────────────────────────── */
+.about-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8rem clamp(1.5rem, 4vw, 4rem) 6rem;
+}
+
+/* ── Eyebrow ──────────────────────────────────── */
+.about-eyebrow {
+  margin-bottom: 1rem;
+}
+
+.about-available {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #5a6e50;
+}
+
+.about-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #6db05a;
+  animation: pulse 2s ease infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.6; transform: scale(0.85); }
+}
+
+/* ── Page title ───────────────────────────────── */
+.about-page-title {
+  font-family: var(--font-ui);
+  font-size: clamp(3.5rem, 7vw, 7rem);
+  font-weight: 300;
+  line-height: 1.0;
+  letter-spacing: -0.03em;
+  color: #1c1917;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+/* ── Two column layout ────────────────────────── */
+.about-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+/* ── Left card ────────────────────────────────── */
+.about-card {
+  position: sticky;
+  top: 6rem;
+}
+
+.about-card-inner {
+  background: #fff;
+  border: 0.5px solid rgba(60,50,40,0.12);
+  border-radius: 16px;
+  padding: clamp(1.5rem, 2.5vw, 2rem);
+  box-shadow:
+    0 2px 12px rgba(60,50,40,0.06),
+    0 1px 2px rgba(60,50,40,0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Photo */
+.about-photo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-photo-placeholder {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #e8e4dd;
+  border: 2px solid rgba(60,50,40,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-ui);
+  font-size: 1.4rem;
+  font-weight: 300;
+  color: #7a6e63;
+  overflow: hidden;
+}
+
+.about-photo-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Socials */
+.about-card-socials {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.about-card-socials a {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 0.5px solid rgba(60,50,40,0.15);
+  color: #7a6e63;
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.about-card-socials a:hover {
+  background: #1c1917;
+  color: #f5f2ed;
+  border-color: #1c1917;
+}
+
+/* Email */
+.about-card-email {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #1c1917;
+  text-decoration: none;
+  text-align: center;
+  letter-spacing: -0.01em;
+  transition: color 0.2s;
+}
+
+.about-card-email:hover {
+  color: #7a6e63;
+}
+
+/* Divider */
+.about-card-inner > * + * {
+  padding-top: 1.25rem;
+  border-top: 0.5px solid rgba(60,50,40,0.08);
+}
+
+/* Short bio */
+.about-card-bio {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: #7a6e63;
+}
+
+/* CTA button */
+.about-book-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  background: #1c1917;
+  color: #f5f2ed;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.about-book-btn:hover {
+  background: #2e2925;
+  transform: translateY(-1px);
+}
+
+.about-book-arrow {
+  width: 24px;
+  height: 24px;
+  background: #f5f2ed;
+  color: #1c1917;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.about-book-btn:hover .about-book-arrow {
+  transform: rotate(15deg);
+}
+
+/* ── Right column ─────────────────────────────── */
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2rem, 4vw, 3.5rem);
+}
+
+/* Long bio */
+.about-bio-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.about-bio-lead {
+  font-family: var(--font-ui);
+  font-size: clamp(1.4rem, 2.2vw, 2rem);
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: #1c1917;
+}
+
+.about-bio-body {
+  font-family: var(--font-body);
+  font-size: clamp(0.88rem, 1vw, 0.95rem);
+  line-height: 1.85;
+  color: #7a6e63;
+}
+
+/* Skills */
+.about-skills-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: clamp(1.5rem, 3vw, 2.5rem);
+  border-top: 0.5px solid rgba(60,50,40,0.12);
+}
+
+.about-skills-label {
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #b0a89e;
+}
+
+.about-skills-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.about-skills-pills span {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: #1c1917;
+  padding: 0.4rem 1rem;
+  border: 0.5px solid rgba(60,50,40,0.18);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.6);
+}
+
+/* ── Form ─────────────────────────────────────── */
+.about-form-wrap {
+  background: #fff;
+  border: 0.5px solid rgba(60,50,40,0.12);
+  border-radius: 16px;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  box-shadow:
+    0 2px 12px rgba(60,50,40,0.06),
+    0 1px 2px rgba(60,50,40,0.04);
+}
+
+.about-form-title {
+  font-family: var(--font-ui);
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  color: #1c1917;
+  margin-bottom: 1.75rem;
+}
+
+.about-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background: #f8f5f0;
+  border: 0.5px solid rgba(60,50,40,0.12);
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: #1c1917;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  resize: none;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #b0a89e;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: rgba(60,50,40,0.4);
+  background: #fff;
+}
+
+.form-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 1rem;
+  background: #1c1917;
+  color: #f5f2ed;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  margin-top: 0.5rem;
+}
+
+.form-submit:hover {
+  background: #2e2925;
+  transform: translateY(-1px);
+}
+
+.form-submit-icon {
+  font-size: 1rem;
+  transition: transform 0.2s;
+}
+
+.form-submit:hover .form-submit-icon {
+  transform: rotate(15deg);
+}
+
+/* ── Footer ───────────────────────────────────── */
+.about-footer {
+  border-top: 0.5px solid rgba(60,50,40,0.12);
+  padding: 2rem clamp(1.5rem, 4vw, 4rem);
+  text-align: center;
+}
+
+.about-footer p {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #b0a89e;
+}
+
+/* ── Responsive ───────────────────────────────── */
+@media (max-width: 900px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card {
+    position: relative;
+    top: auto;
+  }
+
+  .about-card-inner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .about-photo-wrap {
+    flex-shrink: 0;
+  }
+
+  .about-card-email,
+  .about-card-bio {
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-card-inner {
+    flex-direction: column;
+  }
+}

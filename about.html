@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Yesuah Jirah Lorenzo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/about.css" />
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav id="navbar">
+    <a href="index.html#home" class="nav-logo">
+      <img src="images/SVG/yesuah-logo.svg" alt="Yesuah Lorenzo" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="about.html" class="nav-active">About & Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="about-main">
+
+    <!-- Page label -->
+    <div class="about-eyebrow">
+      <span class="about-available">
+        <span class="about-dot"></span>
+        Available for freelance work
+      </span>
+    </div>
+
+    <!-- Page title -->
+    <h1 class="about-page-title">About me</h1>
+
+    <!-- Two column layout -->
+    <div class="about-layout">
+
+      <!-- LEFT — Identity card -->
+      <aside class="about-card">
+
+        <div class="about-card-inner">
+
+          <!-- Profile photo -->
+          <div class="about-photo-wrap">
+            <div class="about-photo-placeholder">
+              <img src="images/Semiformal.JPG" alt="Yesuah Lorenzo portrait">
+              <!-- Replace div above with: <img src="images/your-photo.jpg" alt="Yesuah Lorenzo"> -->
+            </div>
+          </div>
+
+          <!-- Social icons -->
+          <div class="about-card-socials">
+            <a href="https://www.linkedin.com/in/yesuah-jirah-lorenzo/" target="_blank" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://www.instagram.com/soswah_/" target="_blank" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.behance.net/soswah_" target="_blank" aria-label="Behance">
+              <i class="fa-brands fa-behance"></i>
+            </a>
+          </div>
+
+          <!-- Email -->
+          <a href="mailto:lyesuahj@gmail.com" class="about-card-email">
+            lyesuahj@gmail.com
+          </a>
+
+
+
+          <!-- CTA -->
+          <a href="mailto:lyesuahj@gmail.com" class="about-book-btn">
+            Get in touch
+            <span class="about-book-arrow">↗</span>
+          </a>
+
+        </div>
+
+      </aside>
+
+      <!-- RIGHT — Bio + Form -->
+      <div class="about-right">
+
+        <!-- Long bio -->
+        <div class="about-bio-block">
+          <p class="about-bio-lead">
+            Hi, I'm Yesuah — a multimedia creative with a passion for crafting visual systems that communicate, resonate, and endure.
+          </p>
+          <p class="about-bio-body">
+            With a background in graphic design, branding, and digital interfaces, I specialize in building cohesive visual identities from the ground up for organizations, campaigns, and brands that want to be remembered.
+          </p>
+          <p class="about-bio-body">
+            My process is rooted in understanding the story behind each project first, then translating that into a visual language that doesn't just look good — it works across every touchpoint, from social media to print to physical merchandise.
+          </p>
+          <p class="about-bio-body">
+            Currently open to freelance projects and creative collaborations. Let's make something great together.
+          </p>
+        </div>
+
+        <!-- Skills -->
+        <div class="about-skills-block">
+          <span class="about-skills-label">What I do</span>
+          <div class="about-skills-pills">
+            <span>Social Media</span>
+            <span>Branding</span>
+            <span>Marketing</span>
+            <span>Editorial</span>
+            <span>Logo Design</span>
+            <span>Merchandise</span>
+            <span>Figma</span>
+            <span>Digital Art</span>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="about-form-wrap">
+          <h2 class="about-form-title">Let's get in touch</h2>
+
+          <!--
+            TO INTEGRATE EMAIL SENDING:
+            1. Sign up at https://formspree.io (free)
+            2. Replace action="#" with action="https://formspree.io/f/YOUR_ID"
+            3. Change method to "POST"
+            4. Done — no backend needed
+          -->
+          <form class="about-form" action="#" method="POST" id="contactForm">
+
+            <div class="form-group">
+              <input
+                type="text"
+                name="name"
+                id="name"
+                placeholder="Name"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Email"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <textarea
+                name="message"
+                id="message"
+                placeholder="Leave me a message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">
+              <span class="form-submit-text">Send Message</span>
+              <span class="form-submit-icon">↗</span>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="about-footer">
+    <p>© 2025 Yesuah Jirah Lorenzo</p>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>
